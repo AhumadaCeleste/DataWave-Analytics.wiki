@@ -3,36 +3,16 @@ Welcome to the DataWave-Analytics wiki!
 ![image](https://github.com/user-attachments/assets/15f56b60-a4d8-45a8-b80a-265d68a85127)
 
 
+DataWave Analytics es un proyecto de análisis de datos desarrollado con herramientas avanzadas, como Power BI, para transformar datos brutos en información estratégica. Este proyecto sigue los principios fundamentales de un proceso de análisis de datos, que incluye la recopilación, limpieza, modelado y visualización de datos, con el objetivo de facilitar la toma de decisiones informadas en el ámbito educativo.
 
-PROYECTO FINAL          DataWave Analytics
-Ahumada Marìa Celeste
+El proyecto se enfoca en procesar grandes volúmenes de datos históricos sobre matrículas, ofertas académicas y características geográficas, organizándolos en un dashboard interactivo. Este dashboard ofrece una representación visual clara, mediante gráficos, tablas y mapas, que permite a los responsables del sistema educativo identificar tendencias, analizar KPIs clave, como la evolución de matrícula o la alineación de la oferta académica con sectores socioproductivos, y tomar decisiones estratégicas.
 
+Fases principales del proyecto DataWave Analytics:
 
-
-
-
-Ìndice:
-- - - - X
-Listado de secciones y subsecciones con numero de pagina
-Tal tema  – - - - - - - - - - - - - - - - - - - - - - - - - - - - Página 2
-Tal tema  – - - - - - - - - - - - - - - - - - - - - - - - - - - - Página 2
-Tal tema  – - - - - - - - - - - - - - - - - - - - - - - - - - - - Página 2
-Tal tema  – - - - - - - - - - - - - - - - - - - - - - - - - - - - Página 2
-Tal tema  – - - - - - - - - - - - - - - - - - - - - - - - - - - - Página 2
-Tal tema  – - - - - - - - - - - - - - - - - - - - - - - - - - - - Página 2
-
-
-
-
-
-
-Introducciòn 
-- - - - X
-
-El Ministerio de Educación de la Provincia de Córdoba cuenta con una Inspección de Nivel Superior Técnica, encargada de gestionar la oferta educativa pública de tecnicaturas de nivel superior. Estas ofertas, distribuidas entre instituciones públicas en toda la provincia, abarcan diversos sectores socioproductivos, como salud, agropecuario, informática, alimentos, entre otros. Cada año, al finalizar el ciclo lectivo, las instituciones tienen la oportunidad de solicitar nuevas ofertas o renovar las existentes.
-Actualmente, este departamento carece de un análisis sistemático y profundo que proporcione indicadores precisos basados en técnicas avanzadas de análisis de datos. Si bien se cuenta con datos dispersos relacionados con las ofertas académicas, las matrículas y los indicadores geográficos, estos no han sido transformados en información estructurada y comprensible que permita una toma de decisiones efectiva. Esta carencia limita la capacidad de visualizar fácilmente las ofertas académicas por departamento, localidad y matrícula, ni medir con precisión la tasa de rendimiento educativo. Además, dificulta evaluar si la oferta educativa de una localidad específica está alineada con las demandas del sector socioproductivo de la zona, un aspecto clave para ampliar las oportunidades de inserción laboral de los egresados en su contexto regional.
-
-
-
-El proyecto se basa en el análisis de un conjunto de datos proporcionado a través de Google Sheets por el organismo correspondiente. Este dataset incluye listados de institutos con indicadores geográficos relacionados con las ofertas académicas y las matrículas asociadas de los años 2022, 2023 y 2024. El objetivo principal es desarrollar un sistema analítico que transforme estos datos históricos en información útil para evaluar la situación actual y las tendencias pasadas mediante un dashboard estratégico. Además, se incluye la oferta académica prevista para 2025, basada en los sectores identificados, como parte del análisis preliminar. Una vez iniciado el ciclo lectivo, se incorporarán los datos de matrícula correspondientes a ese año para completar el análisis. Este enfoque permitirá tomar decisiones tácticas y estratégicas, incluyendo la autorización de nuevas ofertas educativas y la evaluación del rendimiento de las cohortes existentes, optimizando finalmente la disposición de recursos públicos y asegurando que las ofertas educativas respondan a las necesidades reales de los sectores socioproductivos.
-
+Recopilación de datos: Consolidación de datasets históricos proporcionados por el cliente, como registros de matrícula y características institucionales.
+Limpieza y transformación: Depuración de datos para eliminar inconsistencias y garantizar su integridad.
+Modelado: Definición de relaciones entre los datos, preparación de cálculos y generación de métricas clave.
+Visualización: Creación de un dashboard en Power BI que integre gráficos interactivos y mapas para facilitar el análisis.
+Validación: Asegurar la precisión del dashboard a través de revisiones con los responsables del proyecto.
+Despliegue: Implementación del dashboard para su uso operativo, táctico y estratégico.
+Con DataWave Analytics, el Ministerio de Educación no solo optimiza la gestión educativa, sino que también impulsa decisiones basadas en datos que mejoran la alineación entre la oferta académica y las necesidades laborales, promoviendo un uso más efectivo de los recursos públicos.
