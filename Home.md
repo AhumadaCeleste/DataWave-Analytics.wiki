@@ -3,7 +3,7 @@
 
 **DataWave Analytics** es un proyecto de análisis de datos desarrollado con herramientas avanzadas, como Power BI, para transformar datos brutos en información estratégica. Este proyecto sigue los principios fundamentales de un proceso de análisis de datos, que incluye la recopilación, limpieza, modelado y visualización de datos, con el objetivo de facilitar la toma de decisiones informadas en el ámbito educativo.
 
-El proyecto se enfoca en procesar grandes volúmenes de datos históricos sobre matrículas, ofertas académicas y características geográficas, organizándolos en un dashboard interactivo. Este dashboard ofrece una representación visual clara, mediante gráficos, tablas y mapas, que permite a los responsables del sistema educativo identificar tendencias, analizar KPIs clave, como la evolución de matrícula o la alineación de la oferta académica con sectores socioproductivos, y tomar decisiones estratégicas.
+El proyecto se enfoca en procesar datos históricos sobre matrículas, ofertas académicas y características geográficas, organizándolos en un dashboard interactivo. Este dashboard ofrece una representación visual clara, mediante gráficos, tablas y mapas, que permite a los responsables del sistema educativo identificar tendencias, analizar KPIs clave, como la evolución de matrícula o la alineación de la oferta académica con sectores socioproductivos, y tomar decisiones estratégicas.
 
 Fases principales del proyecto DataWave Analytics:
 
