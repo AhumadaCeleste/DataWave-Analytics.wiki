@@ -1,6 +1,6 @@
 Welcome to the DataWave-Analytics wiki!
 
-![image](https://github.com/user-attachments/assets/c85411a6-97e6-4f33-a539-ba3343306ee4)
+![image](https://github.com/user-attachments/assets/15f56b60-a4d8-45a8-b80a-265d68a85127)
 
 
 
