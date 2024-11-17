@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/6448d908-08b2-4950-8d08-95961819d246)
+
 Como parte del proceso inicial de análisis, se utilizó un video proporcionado por el cliente para identificar y documentar los requisitos clave del proyecto. Este video, que está disponible en el siguiente: [requerimientos del cliente](https://drive.google.com/file/d/1W1ViKRmWKx2JP8p-Bg8xtHAE9DaLsFQR/view?usp=sharing), incluye una presentación del Director de Educación Técnica y Formación Profesional, donde se detallan las expectativas, necesidades y objetivos relacionados con el desarrollo del dashboard.
 A partir del contenido del video, se procedió a:
 Extracción de Información Relevante:
