@@ -1,4 +1,8 @@
 Welcome to the DataWave-Analytics wiki!
+
+![image](https://github.com/user-attachments/assets/960e29f3-68ff-4d68-a6ee-991d04e6a1bb)
+
+
 PROYECTO FINAL          DataWave Analytics
 Ahumada Marìa Celeste
 
