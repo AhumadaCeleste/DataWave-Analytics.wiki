@@ -1,6 +1,8 @@
+![image](https://github.com/user-attachments/assets/2d49081c-ed0b-46e8-a9f3-54ed91e1253f)
+***
 
+Requerimientos del cliente ‐ ‐ ‐ ‐ X
 
-Objetivo del Proyecto:
 El Director de Educación Técnica y Formación Profesional ha solicitado el desarrollo de un dashboard educativo integral que permita visualizar y analizar de manera detallada los indicadores clave de la oferta educativa y las matrículas. Este dashboard debe proporcionar una representación clara y precisa de las inscripciones, segmentadas por ciclos y niveles educativos, para facilitar la toma de decisiones estratégicas basadas en datos.
 Puntos Clave del Requerimiento:
 Análisis de Matrículas:
