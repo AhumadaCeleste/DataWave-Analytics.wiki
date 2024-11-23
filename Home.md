@@ -14,3 +14,5 @@ Visualización: Creación de un dashboard en Power BI que integre gráficos inte
 Validación: Asegurar la precisión del dashboard a través de revisiones con los responsables del proyecto.
 Despliegue: Implementación del dashboard para su uso operativo, táctico y estratégico.
 Con DataWave Analytics, el Ministerio de Educación no solo optimiza la gestión educativa, sino que también impulsa decisiones basadas en datos que mejoran la alineación entre la oferta académica y las necesidades laborales, promoviendo un uso más efectivo de los recursos públicos.
+
+Acceso a DRIVE con la Documentación: https://docs.google.com/document/d/1eSN2joDAd0DkLVrT2AuOcSD0IF-JeiLTP5O77ImI23A/edit?usp=sharing
